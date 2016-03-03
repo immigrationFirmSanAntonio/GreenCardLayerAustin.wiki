@@ -1,3 +1,5 @@
+![Immigration Lawyers Dallas](http://www.immigrationconsultingdirect.com/wp-content/uploads/2016/03/Green-card-lawyer-houston.png)
+
 ## Permanent resident
 To become permanent resident of United States you need to hold the green card .green card is a proof that you and your immediate family have the permission to stay permanently and work in the country. The permanent residents of 18 year old or older, need to be keep green card all times with them.
 
@@ -6,7 +8,7 @@ Once card is issued it is valid for next 10 years. At least six months before th
 ## Permanent resident on a conditional basis  
 
 If you are married to a U.S citizen or green card holder you will get permanent resident status on a conditional basis. If the card is conditional it is valid for 2 year. You and your spouse must apply using form I-750 to remove this condition status on residence before three months of expiry date of conditional resident card.
-Some of Immigration Firm San Antonio is available to aid you in your application for green cards, visas and other documentation. 
+Some of [Immigration Firm San Antonio](http://www.immigrationconsultingdirect.com/naturalization-services-dallas-san-antonio/) is available to aid you in your application for green cards, visas and other documentation. 
 
 ### There are various ways to become a green card holder.
    1.	Green card through family
@@ -45,4 +47,4 @@ To issue diversity visa you must meet the following criteria:
 Entrepreneurs, their spouse and children under 21 can obtain a green card through investment in US commercial enterprise .Entrepreneurs must also create 10 permanent jobs for US workers to obtain the green card . If the business in located in rural or high unemployment area then entrepreneurs must invest in their business at least $500,000.
 In USA up to 10,000 Entrepreneurs get the green card every year.
  
-If you have any queries or questions get in touch Green card lawyer Austin get solve your questions.
+If you have any queries or questions get in touch [Green Card Lawyer Austin](http://www.immigrationconsultingdirect.com/green-card-lawyer-houston-austin/)get solve your questions.
