@@ -9,23 +9,23 @@ If you are married to a U.S citizen or green card holder you will get permanent 
 Some of Immigration Firm San Antonio is available to aid you in your application for green cards, visas and other documentation. 
 
 ### There are various ways to become a green card holder.
-  ** 1.	Green card through family**
-   **2.	Green card through employment**
-   **3.	Green card lottery**
-   **4.	Green card through investment**
+   1.	Green card through family
+   2.	Green card through employment
+   3.	Green card lottery
+   4.	Green card through investment
 
 ## 1. Green card through family
 
 US Immigration law allows US citizen to sponsor for permanent residency to his or her following eligible relatives:
 
-1.	Spouse of  US citizen 
-2.	Siblings if US citizen   21 year old or older 
-3.	Married sons or daughters of any age
-4.	Unmarried son or daughter 21 year old or older
-5.	Unmarried children under 21 years old
-6.	Parents of US citizen is 21 years old or older
+  1.	Spouse of  US citizen 
+  2.	Siblings if US citizen   21 year old or older 
+  3.	Married sons or daughters of any age
+  4.	Unmarried son or daughter 21 year old or older
+  5.	Unmarried children under 21 years old
+  6.	Parents of US citizen is 21 years old or older
 
-2. Green card through employment
+## 2. Green card through employment
 
 If you have a permanent employment opportunity in US Then you can obtain a green card. A U.S Employer may also sponsor a green card to you based on permanent job offer in US. To obtain green card through job both employer and employee need to go through multi step process.
 
