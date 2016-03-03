@@ -9,12 +9,12 @@ If you are married to a U.S citizen or green card holder you will get permanent 
 Some of Immigration Firm San Antonio is available to aid you in your application for green cards, visas and other documentation. 
 
 ### There are various ways to become a green card holder.
-### 1.	Green card through family
-### 2.	Green card through employment
-### 3.	Green card lottery
-### 4.	Green card through investment
+  ** 1.	Green card through family**
+   **2.	Green card through employment**
+   **3.	Green card lottery**
+   **4.	Green card through investment**
 
-1. Green card through family
+## 1. Green card through family
 
 US Immigration law allows US citizen to sponsor for permanent residency to his or her following eligible relatives:
 
@@ -32,7 +32,7 @@ If you have a permanent employment opportunity in US Then you can obtain a green
 The first process for employer is to fill the application for labor certification and get approved it from the US Department Of Labor. Once the labor certification gets approved by US Department Of Labor, next step of process by employer is to fill the green card application form I-140 on behalf of foreign professional.
 There are several categories of  Employee based Visa Like EB1,EB2,EB3,EB4 visa based on the ability of employee.
 
-3. Green card lottery
+## 3. Green card lottery
 
 The diversity immigrant Visa program also known as DV program. It is a lottery program it is also known as Green Card Lottery which is held annually by USA for the countries with historically low level of immigration to United States. The USA draws randomly 50,000 immigrant visas to individuals from such countries.
 
@@ -40,7 +40,7 @@ To issue diversity visa you must meet the following criteria:
 1.	High School Qualification
 2.	Work experience of 2 years in qualifying DV occupations within  the last 5 years
 
-4. Green card through investment
+## 4. Green card through investment
 
 Entrepreneurs, their spouse and children under 21 can obtain a green card through investment in US commercial enterprise .Entrepreneurs must also create 10 permanent jobs for US workers to obtain the green card . If the business in located in rural or high unemployment area then entrepreneurs must invest in their business at least $500,000.
 In USA up to 10,000 Entrepreneurs get the green card every year.
