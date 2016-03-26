@@ -8,6 +8,7 @@ It is popular belief that you need an immigration lawyer only if your applicatio
 There are few processing centers in the country, for example if you are applying for fiancee visa (K1 visa) then there are 
 Thousands of people from all over the globe come to United States seeking the big American dream. The biggest hurdle in achieving that dream is the immigration process and finally naturalization process to become a full-fledged US citizen.
 There are a number of reasons why you should get legal immigration status, for starters if you are a legal immigrant then you are entitled to many economic, medical and social benefits. 
+
 If you are not a legal immigrant then you can’t open a bank account, rent apartment, buy a car and above all leave freely. Alright you get the picture! Now that you know the importance of a green card (every legal immigrant gets this) let’s see how hiring professional immigration lawyers Dallas is going to help you.
 only two USCIS centers in entire US which process all the applications between them, so if anything goes wrong with your application you have to start the whole process from scratch again. The delay in processing your application is very huge making it imperative to hire [immigration and naturalization services Dallas](http://www.immigrationconsultingdirect.com/naturalization-services-dallas-san-antonio/). Professional lawyers will make sure that your application is in order ensuring quick and one time processing.
 ### 3. Right advice
